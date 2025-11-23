@@ -1,0 +1,39 @@
+{
+  "name": "ai-newsletter",
+  "version": "1.0.0",
+  "description": "Automated AI-powered newsletter system that scrapes news.smol.ai, generates personalized summaries, and delivers via email",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "vitest",
+    "type-check": "tsc --noEmit"
+  },
+  "keywords": [
+    "newsletter",
+    "ai",
+    "automation",
+    "cloudflare-workers"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@cloudflare/workers-types": "^4.20241127.0",
+    "@react-email/components": "^0.0.25",
+    "@react-email/render": "^1.0.1",
+    "@supabase/supabase-js": "^2.39.0",
+    "cheerio": "^1.0.0",
+    "e2b": "^1.0.2",
+    "openai": "^4.20.1",
+    "react": "^18.2.0",
+    "react-email": "^3.0.1",
+    "resend": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.4",
+    "@types/react": "^18.2.45",
+    "typescript": "^5.3.3",
+    "vitest": "^1.0.4",
+    "wrangler": "^3.78.12"
+  }
+}

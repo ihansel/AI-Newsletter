@@ -1,0 +1,23 @@
+name = "ai-newsletter"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+[triggers]
+crons = [
+  "0 9 * * *",   # Daily at 9 AM UTC
+  "0 9 * * 0"    # Weekly on Sunday at 9 AM UTC
+]
+
+# Environment variables (non-secret)
+[vars]
+ENVIRONMENT = "development"
+
+# Secrets should be added via: wrangler secret put <SECRET_NAME>
+# - SUPABASE_URL
+# - SUPABASE_KEY
+# - OPENAI_API_KEY
+# - RESEND_API_KEY
+# - E2B_API_KEY
+
+[[env.production.vars]]
+ENVIRONMENT = "production"
